@@ -1,0 +1,17 @@
+{
+"name": "Raspadita",
+"short_name": "Raspadita",
+"start_url": "index.html",
+"display": "standalone",
+"orientation": "landscape",
+"background_color": "#111111",
+"theme_color": "#111111",
+
+"icons": [
+    {
+    "src": "homer.png",
+    "sizes": "192x192",
+    "type": "image/png"
+    }
+  ]
+}
